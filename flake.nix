@@ -18,7 +18,7 @@
             lockFile = ./Cargo.lock;
             # Bump together with Cargo.lock. Fetched at build time, so a
             # rebased niri fork only breaks machines without it in a cache.
-            outputHashes."niri-ipc-26.4.0" = "sha256-Fn8QHcgH/EWUwrXWFR7A8hVnTpM2keWGvbA5ILGrHUk=";
+            outputHashes."niri-ipc-26.4.0" = "sha256-cZMZ2KUWVo2NPs6icPd1t6/JyBe1T+FucL1MT2KtT7c=";
           };
         };
 
